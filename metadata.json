@@ -1,0 +1,8 @@
+{
+  "name": "Remix ChronoPrompt",
+  "description": "Schedule and execute autonomous AI prompts at exact future times, even while sleeping and with screen off.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

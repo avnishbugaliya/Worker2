@@ -1,0 +1,27 @@
+<resources>
+    <string name="app_name">ChronoPrompt</string>
+    <string name="notif_channel_running_name">Active Task Execution</string>
+    <string name="notif_channel_running_desc">Silent ongoing status while a scheduled prompt wakes the device and calls your AI provider.</string>
+    <string name="notif_channel_results_name">Task Completion Summaries</string>
+    <string name="notif_channel_results_desc">Silent morning summary notifications for completed and failed scheduled prompts.</string>
+    <string name="notif_running_title">ChronoPrompt Running</string>
+    <string name="nav_schedule">Schedule</string>
+    <string name="nav_activity">Activity</string>
+    <string name="nav_vault">Vault</string>
+    <string name="nav_settings">Settings</string>
+    <string name="hero_empty_cd">ChronoPrompt orbital chronometer artwork</string>
+    <string name="back_cd">Navigate back</string>
+    <string name="add_task_cd">Create new scheduled task</string>
+    <string name="run_now_cd">Run task now</string>
+    <string name="pause_task_cd">Pause task</string>
+    <string name="resume_task_cd">Resume task</string>
+    <string name="duplicate_task_cd">Duplicate task</string>
+    <string name="delete_task_cd">Delete task</string>
+    <string name="edit_task_cd">Edit task</string>
+    <string name="copy_output_cd">Copy output markdown</string>
+    <string name="export_md_cd">Export as Markdown</string>
+    <string name="export_json_cd">Export as JSON</string>
+    <string name="toggle_key_visibility_cd">Toggle API key visibility</string>
+    <string name="permissions_cd">Open permissions checklist</string>
+    <string name="clear_logs_cd">Clear execution logs</string>
+</resources>
